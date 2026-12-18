@@ -1,0 +1,5 @@
+<menu>
+    <Services>
+        <CodexAsApi VisibleName="Codex as API" cssClass="fa fa-plug fa-fw" url="/ui/codexasapi/general/index" Order="95"/>
+    </Services>
+</menu>

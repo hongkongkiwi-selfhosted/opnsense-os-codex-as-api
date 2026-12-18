@@ -1,0 +1,4 @@
+{% set key = OPNsense.CodexAsApi.adminkey|default('')|trim %}
+{% if key != '' %}
+export CODEX_AS_API_ADMIN_KEY={{ key|tojson }}
+{% endif %}

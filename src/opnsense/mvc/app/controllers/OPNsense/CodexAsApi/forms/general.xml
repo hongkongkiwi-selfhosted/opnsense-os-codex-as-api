@@ -1,0 +1,38 @@
+<form>
+    <field>
+        <id>general.enabled</id>
+        <label>Enabled</label>
+        <type>checkbox</type>
+        <help>Enable the codex-as-api server.</help>
+    </field>
+    <field>
+        <id>general.listenaddress</id>
+        <label>Listen Address</label>
+        <type>text</type>
+        <help>IP address to bind to. Use 0.0.0.0 for all IPv4 interfaces.</help>
+    </field>
+    <field>
+        <id>general.port</id>
+        <label>Port</label>
+        <type>text</type>
+        <help>TCP port for the API server. Default is 18080.</help>
+    </field>
+    <field>
+        <id>general.adminkey</id>
+        <label>Admin Key</label>
+        <type>text</type>
+        <help>Administrator bearer key for /auth/* management endpoints. Required to log in and store ChatGPT credentials.</help>
+    </field>
+    <field>
+        <id>general.modelid</id>
+        <label>Default Model</label>
+        <type>text</type>
+        <help>Optional default model override (CODEX_AS_API_MODEL). Leave empty to use the live catalog default.</help>
+    </field>
+    <field>
+        <id>general.statedir</id>
+        <label>State Directory</label>
+        <type>text</type>
+        <help>Directory for the application-owned OAuth credential store (auth.json). Default is /var/db/codex-as-api.</help>
+    </field>
+</form>

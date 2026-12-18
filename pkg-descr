@@ -1,0 +1,3 @@
+OPNsense plugin for running codex-as-api on the firewall: ChatGPT/Codex OAuth to OpenAI and Anthropic compatible API endpoints, with configd service control, config.xml settings, syslog and a bundled native Rust binary.
+
+WWW: https://github.com/hongkongkiwi-selfhosted/opnsense-os-codex-as-api

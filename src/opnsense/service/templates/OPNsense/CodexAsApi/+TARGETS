@@ -1,0 +1,2 @@
+codexasapi:/etc/rc.conf.d/codexasapi
+env:/usr/local/etc/codex-as-api/env

@@ -1,0 +1,9 @@
+<acl>
+    <page-services-codexasapi>
+        <name>Services: Codex as API</name>
+        <patterns>
+            <pattern>ui/codexasapi/*</pattern>
+            <pattern>api/codexasapi/*</pattern>
+        </patterns>
+    </page-services-codexasapi>
+</acl>

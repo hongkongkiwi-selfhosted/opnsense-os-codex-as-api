@@ -1,0 +1,9 @@
+{% if helpers.exists('OPNsense.CodexAsApi.enabled') and OPNsense.CodexAsApi.enabled == '1' %}
+codexasapi_enable="YES"
+{% else %}
+codexasapi_enable="NO"
+{% endif %}
+codexasapi_host="{{ OPNsense.CodexAsApi.listenaddress|default('0.0.0.0') }}"
+codexasapi_port="{{ OPNsense.CodexAsApi.port|default('18080') }}"
+codexasapi_path="{{ OPNsense.CodexAsApi.statedir|default('/var/db/codex-as-api') }}"
+codexasapi_model="{{ OPNsense.CodexAsApi.modelid|default('') }}"

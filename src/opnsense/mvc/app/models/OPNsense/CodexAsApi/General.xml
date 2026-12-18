@@ -1,0 +1,38 @@
+<model>
+    <mount>//OPNsense/CodexAsApi</mount>
+    <description>Codex as API settings</description>
+    <version>1.0.0</version>
+    <items>
+        <enabled type="BooleanField">
+            <Default>0</Default>
+            <Required>Y</Required>
+        </enabled>
+        <listenaddress type="NetworkField">
+            <Default>0.0.0.0</Default>
+            <Required>Y</Required>
+            <NetMaskAllowed>N</NetMaskAllowed>
+            <ValidationMessage>Please provide a valid IP address to bind to.</ValidationMessage>
+        </listenaddress>
+        <port type="PortField">
+            <Default>18080</Default>
+            <Required>Y</Required>
+            <ValidationMessage>Please provide a valid port number between 1 and 65535.</ValidationMessage>
+        </port>
+        <adminkey type="TextField">
+            <Required>N</Required>
+            <Mask>/^[A-Za-z0-9._~+\/=-]*$/</Mask>
+            <ValidationMessage>Use letters, digits and . _ ~ + / = - only.</ValidationMessage>
+        </adminkey>
+        <modelid type="TextField">
+            <Required>N</Required>
+            <Mask>/^[A-Za-z0-9._:-]*$/</Mask>
+            <ValidationMessage>Use letters, digits and . _ : - only.</ValidationMessage>
+        </modelid>
+        <statedir type="TextField">
+            <Default>/var/db/codex-as-api</Default>
+            <Required>Y</Required>
+            <Mask>/^\/[a-zA-Z0-9._\/-]+$/</Mask>
+            <ValidationMessage>State directory must be an absolute path.</ValidationMessage>
+        </statedir>
+    </items>
+</model>

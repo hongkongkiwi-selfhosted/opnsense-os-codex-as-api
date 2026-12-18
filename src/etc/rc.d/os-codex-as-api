@@ -1,0 +1,29 @@
+#!/bin/sh
+# PROVIDE: codexasapi
+# REQUIRE: LOGIN NETWORKING
+# KEYWORD: shutdown
+
+. /etc/rc.subr
+
+name="codexasapi"
+rcvar="codexasapi_enable"
+command="/usr/sbin/daemon"
+procname="/usr/local/bin/codex-as-api"
+pidfile="/var/run/codex-as-api.pid"
+start_precmd="codexasapi_prestart"
+
+load_rc_config $name
+
+: ${codexasapi_enable:="NO"}
+: ${codexasapi_logfile:="/var/log/codex-as-api.log"}
+: ${codexasapi_user:="_codex"}
+
+codexasapi_prestart()
+{
+    /usr/local/opnsense/scripts/OPNsense/CodexAsApi/prepare.sh || return 1
+    return 0
+}
+
+command_args="-H -p ${pidfile} -u ${codexasapi_user} -o ${codexasapi_logfile} /usr/local/opnsense/scripts/OPNsense/CodexAsApi/run.sh"
+
+run_rc_command "$1"
